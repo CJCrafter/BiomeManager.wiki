@@ -1,6 +1,6 @@
 ## Modules
 * [[Commands]]
-* [[Examples]]
+* [[FAQ]]
 * [Youtube Tutorial]
 
 ## Getting Started
@@ -14,4 +14,4 @@ To install the plugin:
 4. Start your server.
 
 Do not use Plugman (or similar) to reload the plugin! You cannot edit the config files manually, 
-so there is no reload command. You must use [[Commands]] to edit your biomes..
+so there is no reload command. You must use [[Commands]] to edit your biomes.
